@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', async () => {
-      const emailText = copyEmailBtn.getAttribute('data-email') || 'contact@hamkapps.in';
+      const emailText = copyEmailBtn.getAttribute('data-email') || 'info@sales.hamkapps.in';
       try {
         await navigator.clipboard.writeText(emailText);
         if (copyFeedback) {

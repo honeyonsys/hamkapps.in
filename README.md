@@ -2,7 +2,7 @@
 
 > Showcase & index landing page for HAMK Apps products — including SaaS applications, browser plugins & extensions, developer tools, and API integrations.
 
-Designed in a modern **Light Theme** with responsive layouts, instant category filtering, live product search, and direct contact details (email & phone).
+Designed in a modern **Light Theme** with responsive layouts, instant category filtering, live product search, and direct contact details (email).
 
 ---
 
@@ -29,8 +29,7 @@ Simply double-click `index.html` to open it in any modern web browser.
 
 ## 📬 Contact Details
 
-The landing page provides direct contact cards:
-- **Email**: `contact@hamkapps.in` (and `honeyonsys@gmail.com`)
-- **WhatsApp / Phone**: `+91 70871 96464` ([wa.me/917087196464](https://wa.me/917087196464))
+The landing page provides a direct email contact card:
+- **Email**: `info@sales.hamkapps.in`
 
-To update your email or WhatsApp number, search for them in [`index.html`](index.html) and replace them with your actual details.
+To update your email, search for it in [`index.html`](index.html) and replace it with your actual details.
